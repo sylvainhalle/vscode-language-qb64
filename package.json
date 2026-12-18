@@ -1,0 +1,64 @@
+{
+    "name": "qb64",
+    "displayName": "QB64",
+    "description": "QB64 language support: syntax highlighting, go to definition and outline",
+    "version": "0.1.0",
+    "publisher": "sylvainhalle",
+    "license": "MIT",
+    "engines": {
+        "vscode": "^1.74.0"
+    },
+    "categories": [
+        "Programming Languages"
+    ],
+    "keywords": [
+        "qb64",
+        "qb64pe",
+        "basic",
+        "quickbasic",
+        "qbasic"
+    ],
+    "activationEvents": [
+        "onLanguage:qb64"
+    ],
+    "main": "./extension.js",
+    "capabilities": {
+        "virtualWorkspaces": true,
+        "untrustedWorkspaces": {
+            "supported": true
+        }
+    },
+    "repository": {
+	    "type": "git",
+	    "url": "https://github.com/sylvainhalle/vscode-language-qb64.git"
+    },
+    "homepage": "https://github.com/sylvainhalle/vscode-language-qb64/README.md",
+    "contributes": {
+        "languages": [
+            {
+                "id": "qb64",
+                "aliases": [
+                    "QB64",
+                    "qb64"
+                ],
+                "extensions": [
+                    ".bas",
+                    ".bi",
+                    ".bm"
+                ],
+                "configuration": "./language-configuration.json"
+            }
+        ],
+        "grammars": [
+            {
+                "language": "qb64",
+                "scopeName": "source.basic.qb64",
+                "path": "./syntaxes/qb64.tmLanguage.json"
+            }
+        ]
+    },
+    "scripts": {
+        "test": "node test/parser.test.js",
+        "package": "npx --yes @vscode/vsce package"
+    }
+}

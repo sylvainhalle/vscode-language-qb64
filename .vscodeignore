@@ -1,0 +1,6 @@
+.vscode/**
+.git/**
+.gitignore
+test/**
+cleanup.sh
+**/*.vsix
